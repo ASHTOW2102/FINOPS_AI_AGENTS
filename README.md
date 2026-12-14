@@ -13,6 +13,7 @@ with its own tests.
 | Agent | Description |
 | --- | --- |
 
+| [S3LifecyclePolicyGapAudit](./S3LifecyclePolicyGapAudit) | Flags storage buckets that lack a lifecycle policy to transition or expire old objects, leaving stale data on expensive storage tiers. |
 ## Getting started
 
 ```bash
