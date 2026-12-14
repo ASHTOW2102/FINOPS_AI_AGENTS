@@ -22,6 +22,7 @@ with its own tests.
 | [ReservedInstanceCoverageGapAudit](./ReservedInstanceCoverageGapAudit) | Flags steady-state compute usage that is running on costlier on-demand pricing instead of reserved/committed-use coverage. |
 | [OrphanedSnapshotAudit](./OrphanedSnapshotAudit) | Flags disk snapshots whose source volume no longer exists, left accumulating storage cost indefinitely. |
 | [SpotInstanceInterruptionRiskAudit](./SpotInstanceInterruptionRiskAudit) | Flags workloads running on spot/preemptible capacity without checkpointing or fallback, risking both cost-surprise and job loss. |
+| [MultiCloudCostAnomalyAudit](./MultiCloudCostAnomalyAudit) | Flags sudden day-over-day cost spikes in a cloud provider's billing feed that exceed normal variance. |
 ## Getting started
 
 ```bash
