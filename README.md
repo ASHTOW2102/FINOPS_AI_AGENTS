@@ -1,0 +1,26 @@
+# FINOPS_AI_AGENTS
+
+Practical, self-contained Python agents that audit cloud spend and FinOps
+hygiene — unattached resources, idle capacity, coverage gaps, and other
+common sources of cloud cost leakage.
+
+Every agent exposes a single `audit(...) -> list[dict[str, str]]` function
+returning findings shaped like `{"severity": ..., "issue": ...}`, and ships
+with its own tests.
+
+## Agents
+
+| Agent | Description |
+| --- | --- |
+
+## Getting started
+
+```bash
+cd <AgentName>
+python -m unittest discover -s tests
+```
+
+Each agent folder contains:
+- `agent.py` — the `audit()` function
+- `README.md` — what it does and how to use it
+- `tests/test_agent.py` — unit tests
