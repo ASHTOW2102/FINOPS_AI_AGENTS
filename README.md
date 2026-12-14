@@ -19,6 +19,7 @@ with its own tests.
 | [OversizedInstanceAudit](./OversizedInstanceAudit) | Flags compute instances whose actual CPU/memory utilization is far below what their provisioned size would justify. |
 | [UnusedElasticIPAudit](./UnusedElasticIPAudit) | Flags reserved static IP addresses that are not associated with any running resource and are accruing idle charges. |
 | [CrossRegionDataTransferCostAudit](./CrossRegionDataTransferCostAudit) | Flags services that are routinely transferring large volumes of data across regions, incurring avoidable egress charges. |
+| [ReservedInstanceCoverageGapAudit](./ReservedInstanceCoverageGapAudit) | Flags steady-state compute usage that is running on costlier on-demand pricing instead of reserved/committed-use coverage. |
 ## Getting started
 
 ```bash
