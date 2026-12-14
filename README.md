@@ -18,6 +18,7 @@ with its own tests.
 | [IdleLoadBalancerAudit](./IdleLoadBalancerAudit) | Flags load balancers that have received negligible traffic over a sustained window but are still billed hourly. |
 | [OversizedInstanceAudit](./OversizedInstanceAudit) | Flags compute instances whose actual CPU/memory utilization is far below what their provisioned size would justify. |
 | [UnusedElasticIPAudit](./UnusedElasticIPAudit) | Flags reserved static IP addresses that are not associated with any running resource and are accruing idle charges. |
+| [CrossRegionDataTransferCostAudit](./CrossRegionDataTransferCostAudit) | Flags services that are routinely transferring large volumes of data across regions, incurring avoidable egress charges. |
 ## Getting started
 
 ```bash
