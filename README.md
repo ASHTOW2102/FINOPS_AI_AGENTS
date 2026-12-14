@@ -17,6 +17,7 @@ with its own tests.
 | [UnattachedEBSVolumeAudit](./UnattachedEBSVolumeAudit) | Flags block-storage volumes that are not attached to any running instance and are still accruing cost. |
 | [IdleLoadBalancerAudit](./IdleLoadBalancerAudit) | Flags load balancers that have received negligible traffic over a sustained window but are still billed hourly. |
 | [OversizedInstanceAudit](./OversizedInstanceAudit) | Flags compute instances whose actual CPU/memory utilization is far below what their provisioned size would justify. |
+| [UnusedElasticIPAudit](./UnusedElasticIPAudit) | Flags reserved static IP addresses that are not associated with any running resource and are accruing idle charges. |
 ## Getting started
 
 ```bash
